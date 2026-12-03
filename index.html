@@ -1,0 +1,453 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sol Media | Meta ads, WhatsApp assistants and websites</title>
+<meta name="description" content="Sol Media is a South African studio that runs Meta ads and builds the WhatsApp assistant and website behind them for small businesses.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='21' fill='%2326619C'/%3E%3Cpath d='M13.95 58.32A37 37 0 1 1 41.67 86.05' fill='none' stroke='%2326619C' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F5F3; --ink:#0E2038; --muted:#586A80; --line:#D9DEE4;
+  --lapis:#26619C;
+  --deep:color-mix(in srgb,var(--lapis) 52%,#000);
+  --tint:color-mix(in srgb,var(--lapis) 11%,var(--paper));
+  --accent:var(--lapis);
+  --sky:linear-gradient(180deg,
+    color-mix(in srgb,var(--lapis) 38%,#050f22) 0%,
+    color-mix(in srgb,var(--lapis) 78%,#0b2447) 34%,
+    color-mix(in srgb,var(--lapis) 70%,#fff) 68%,
+    color-mix(in srgb,var(--lapis) 28%,#fff) 100%);
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --c1:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='700'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0042 0.009' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2 0 0 0 -0.7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  --c2:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='700'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.007 0.014' numOctaves='5' seed='23' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2.1 0 0 0 -0.78'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#0A1424;--ink:#EEF1F4;--muted:#9BAABD;--line:#1F3552;--accent:color-mix(in srgb,var(--lapis) 60%,#fff);color-scheme:dark}
+}
+:root[data-theme="dark"]{--paper:#0A1424;--ink:#EEF1F4;--muted:#9BAABD;--line:#1F3552;--accent:color-mix(in srgb,var(--lapis) 60%,#fff);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}p{margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.045em;line-height:.98;margin:0;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+
+/* sky + clouds */
+.sky{position:relative;overflow:hidden;isolation:isolate;color:#fff;background:
+  radial-gradient(60% 46% at 50% 100%,rgba(255,255,255,.6),transparent 72%),var(--sky)}
+.clouds{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 6%,#000 52%);mask-image:linear-gradient(180deg,transparent 6%,#000 52%)}
+.cl{position:absolute;left:0;bottom:-60px;height:700px;width:calc(100% + 1200px);background-repeat:repeat-x;background-size:1200px 700px;will-change:transform;animation:drift 120s linear infinite}
+.cl.a{background-image:var(--c1);opacity:.85}
+.cl.b{background-image:var(--c2);opacity:.7;bottom:-160px;animation-duration:180s;animation-direction:reverse}
+@keyframes drift{to{transform:translateX(-1200px)}}
+.glass{background:rgba(10,30,60,.34);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);border:1px solid rgba(255,255,255,.22)}
+
+.hero .clouds{-webkit-mask-image:linear-gradient(180deg,transparent 46%,#000 90%);mask-image:linear-gradient(180deg,transparent 46%,#000 90%)}
+
+/* sun */
+.sun{position:absolute;left:0;right:0;margin-inline:auto;bottom:calc(var(--strip,160px) - var(--sz) / 2 - 26px);width:var(--sz);aspect-ratio:1;z-index:-2;pointer-events:none;animation:sunrise 3.2s cubic-bezier(.2,.7,.2,1) .2s both}
+.sun svg{width:100%;height:100%;display:block;overflow:visible}
+@keyframes sunrise{from{transform:translateY(36%);opacity:0}to{transform:none;opacity:1}}
+
+/* nav */
+.nav{position:fixed;z-index:50;top:calc(14px + env(safe-area-inset-top,0px));left:0;right:0;margin:0 auto;width:min(940px,calc(100% - 24px));padding:9px 9px 9px 20px;border-radius:999px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#fff;background:color-mix(in srgb,var(--deep) 90%,transparent)}
+.brand{font:700 18px/1 var(--display);text-decoration:none;display:flex;align-items:center;gap:11px;letter-spacing:-.02em;color:#fff}
+.brand svg{width:30px;height:30px;flex:none}
+.brand .wm{font-weight:500}.brand .wm b{font-weight:700}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;color:rgba(255,255,255,.78);transition:color .2s}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-block;padding:16px 28px;border-radius:999px;background:var(--lapis);color:#fff!important;font:500 16px/1 var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--deep)}
+.btn.sm{padding:12px 20px;font-size:15px}
+.btn.paper{background:#F4F5F3;color:var(--deep)!important}
+.btn.paper:hover{background:#fff}
+.btn.glassb{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn.glassb:hover{background:rgba(255,255,255,.24)}
+.nav :focus-visible,.sky :focus-visible{outline-color:#fff}
+
+/* hero */
+.hero{--sz:clamp(300px,34vw,460px);margin:12px;border-radius:44px;min-height:calc(100svh - 24px);display:flex;flex-direction:column}
+.hero-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:150px 24px calc(var(--sz) * .37 - 16px)}
+.pill{display:inline-flex;align-items:center;gap:11px;padding:7px 20px 7px 7px;border-radius:999px;font-size:15px;font-weight:500;letter-spacing:-.005em;margin-bottom:30px}
+.pill svg{width:30px;height:30px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px rgba(255,255,255,.6)}
+h1{font-size:clamp(44px,7.4vw,118px);max-width:12.5em;font-weight:700;letter-spacing:-.05em;line-height:.95}
+h1 span{color:rgba(255,255,255,.72)}
+.lede{margin:30px auto 0;max-width:33em;font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.94);text-shadow:0 1px 16px rgba(8,25,50,.45)}
+.actions{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.strip{margin:0 clamp(12px,3vw,32px) clamp(12px,3vw,32px);border-radius:30px;padding:8px}
+.strip ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:20px 24px 22px}
+.strip li+li{border-left:1px solid rgba(255,255,255,.2)}
+.strip b{display:block;font:700 22px/1 var(--display);letter-spacing:-.03em;margin-bottom:8px}
+.strip span{display:block;font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.82)}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* sections */
+section{padding:130px 0}
+.statement{padding:130px 0 80px}
+.statement p{font:500 clamp(30px,4.8vw,66px)/1.07 var(--display);letter-spacing:-.035em;max-width:18em;text-wrap:balance}
+.statement span{color:var(--muted)}
+h2{font-size:clamp(40px,5.8vw,84px);letter-spacing:-.05em}
+.head{margin-bottom:56px}
+.head p{margin-top:20px;color:var(--muted);max-width:30em}
+
+/* services stage */
+.svc{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:start}
+.item{padding:26px 0;border-top:1px solid var(--line)}
+.item:last-child{border-bottom:1px solid var(--line)}
+.tab{all:unset;display:block;box-sizing:border-box;width:100%;cursor:pointer}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:8px}
+.tab .t{display:block;font:700 clamp(38px,5vw,72px)/1 var(--display);letter-spacing:-.05em;opacity:.3;transition:opacity .3s}
+.tab:hover .t{opacity:.6}
+.tab[aria-selected="true"] .t{opacity:1}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.7,.2,1)}
+.tab[aria-selected="true"]+.more{grid-template-rows:1fr}
+.more>div{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .5s}
+.tab[aria-selected="true"]+.more>div{visibility:visible}
+.more p{margin-top:18px;color:var(--muted);max-width:27em;font-size:17.5px}
+.more ul{list-style:none;margin:22px 0 4px;padding:0;font-size:16px}
+.more li{padding:10px 0;border-top:1px solid var(--line)}
+.flag{display:inline-block;margin-top:18px;font-size:13px;font-weight:500;color:#fff;background:var(--lapis);padding:5px 12px;border-radius:999px}
+.stage{position:sticky;top:96px;border-radius:38px;min-height:min(72vh,620px)}
+.pane{position:absolute;inset:0;display:grid;place-items:center;padding:36px;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .5s,transform .5s,visibility .5s}
+.pane.on{opacity:1;visibility:visible;transform:none}
+.gph{border:1.5px dashed rgba(255,255,255,.65);background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:24px;display:grid;place-items:center;text-align:center;padding:24px;font-size:15px;line-height:1.4;color:#fff}
+.gph b{display:block;font-weight:500;margin-bottom:4px}
+.gph span{opacity:.8;font-size:13.5px}
+.pane.ads .gph{width:min(300px,70%);aspect-ratio:4/5}
+.browser{width:min(540px,100%)}
+.bar{display:flex;gap:7px;padding:0 6px 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.5)}
+.browser .gph{aspect-ratio:16/10}
+.chatwrap{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}
+.chat{width:100%;max-width:350px;background:var(--paper);color:var(--ink);border-radius:28px;padding:18px 16px 14px;box-shadow:0 30px 60px -28px rgba(4,14,30,.6)}
+.chat-h{display:flex;align-items:center;gap:10px;padding:2px 4px 14px;border-bottom:1px solid var(--line);margin-bottom:14px;font-size:14.5px;font-weight:500}
+.chat-h i{width:34px;height:34px;border-radius:50%;background:var(--lapis);flex:none}
+.chat-h small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.b{max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.4;margin-bottom:8px;transition:opacity .45s,transform .45s}
+.js .b{opacity:0;transform:translateY(10px)}
+.js .b.on{opacity:1;transform:none}
+.b.in{background:var(--tint);border-bottom-left-radius:6px;margin-right:auto}
+.b.out{background:var(--deep);color:#F4F5F3;border-bottom-right-radius:6px;margin-left:auto}
+.cap{font-size:13.5px;color:rgba(255,255,255,.85)}
+.also{margin-top:44px;max-width:42em;color:var(--muted);font-size:17px}
+.also b{color:var(--ink);font-weight:500}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:var(--line)}
+.step b{width:45px;height:45px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font:700 15px var(--display);color:var(--accent);position:relative}
+.step:first-child b{background:var(--lapis);color:#fff;border-color:var(--lapis)}
+.step h3{font-size:clamp(28px,2.8vw,38px);margin:24px 0 10px;letter-spacing:-.04em}
+.step p{color:var(--muted);font-size:16.5px;max-width:15em}
+
+/* why */
+.why{background:var(--tint);border-radius:48px;margin:0 12px}
+.why .g{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+.why h2{position:sticky;top:110px}
+.why .sub{margin-top:24px;color:var(--muted);max-width:24em}
+.row{padding:34px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{font-size:clamp(26px,2.8vw,38px);letter-spacing:-.035em;margin-bottom:10px;line-height:1.05}
+.row p{color:var(--muted);max-width:28em}
+
+/* results */
+.ph{border:1.5px dashed color-mix(in srgb,currentColor 40%,transparent);border-radius:22px;display:grid;place-items:center;text-align:center;padding:24px;min-height:240px;color:var(--muted);font-size:15px;line-height:1.4;background:repeating-linear-gradient(135deg,color-mix(in srgb,currentColor 6%,transparent) 0 12px,transparent 12px 24px)}
+.ph b{display:block;font-weight:500;margin-bottom:4px}
+.ph span{opacity:.75;font-size:13.5px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+
+/* contact */
+.contact{margin:12px;border-radius:44px;padding:120px 0 40px}
+.contact h2{font-size:clamp(64px,14vw,220px);letter-spacing:-.065em;line-height:.85}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:80px;align-items:start}
+.cgrid p{color:rgba(255,255,255,.9);max-width:24em;font-size:20px}
+.cgrid .actions{justify-content:flex-start;margin-top:28px}
+form{padding:30px;border-radius:28px;display:grid;gap:20px}
+label{font-size:14px;color:rgba(255,255,255,.88);display:grid;gap:4px}
+input,select,textarea{font:400 17px var(--body);padding:12px 0;border:0;border-bottom:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;width:100%;border-radius:0}
+select option{color:#0E2038}
+textarea{min-height:72px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:0;border-bottom-color:#fff}
+form .btn{justify-self:start}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:100px;padding-top:24px;border-top:1px solid rgba(255,255,255,.25);font-size:14px;color:rgba(255,255,255,.85)}
+
+.reach{list-style:none;margin:34px 0 0;padding:0;font-size:17px;max-width:26em}
+.reach li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.25)}
+.reach li:last-child{border-bottom:1px solid rgba(255,255,255,.25)}
+.reach span{color:rgba(255,255,255,.78)}
+.reach a{text-decoration:none;font-weight:500}
+.reach a:hover{text-decoration:underline}
+
+/* tweaks */
+.tw{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:70;font:500 14px var(--body)}
+.tw>button{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;box-shadow:0 8px 24px -10px rgba(14,32,56,.4)}
+.twp{position:absolute;right:0;bottom:48px;width:230px;padding:18px;border-radius:20px;border:1px solid var(--line);background:var(--paper);color:var(--ink);box-shadow:0 20px 40px -16px rgba(14,32,56,.45);display:grid;gap:16px}
+.twp[hidden]{display:none}
+.twp h4{margin:0 0 8px;font-weight:500;font-size:13px;color:var(--muted)}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;padding:8px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sw button{flex:none;width:40px;height:32px;padding:0;border-radius:10px}
+.sw button[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:2px}
+
+@media (max-width:920px){
+  .nav ul{display:none}
+  .hero{border-radius:30px}
+  .hero-body{padding-top:120px}
+  .strip ol{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(3){border-left:0}
+  .strip li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.2)}
+  section{padding:80px 0}.statement{padding:80px 0 50px}
+  .svc{grid-template-columns:1fr;gap:36px}
+  .stage{position:relative;top:auto;min-height:480px}
+  .steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps::before{display:none}
+  .why{border-radius:32px}
+  .why .g,.cgrid{grid-template-columns:1fr;gap:40px}.why h2{position:static}
+  .tiles{grid-template-columns:1fr}.ph{min-height:150px}
+  .contact{border-radius:30px;padding:80px 0 32px}.cgrid{margin-top:48px}.foot{margin-top:64px}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.strip li{padding:16px 18px}.strip b{font-size:19px}.pill{font-size:13px;gap:9px;padding:6px 16px 6px 6px;white-space:nowrap}.pill svg{width:26px;height:26px}}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}.cl,.sun{animation:none}html{scroll-behavior:auto}.btn,.b,.pane,.more,.more>div{transition:none}.js .b{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav glass rise">
+  <a class="brand" href="#top" aria-label="Sol Media, home"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="21" fill="#F4F5F3"/><path d="M13.95 58.32A37 37 0 1 1 41.67 86.05" fill="none" stroke="#F4F5F3" stroke-width="5.5" stroke-linecap="round"/></svg><span class="wm"><b>Sol</b> Media</span></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">How we work</a></li>
+    <li><a href="#why">Why us</a></li>
+  </ul></nav>
+  <a class="btn sm paper" href="#contact">Book a call</a>
+</header>
+
+<main id="top">
+  <div class="sky hero">
+    <div class="clouds" aria-hidden="true"><div class="cl b"></div><div class="cl a"></div></div>
+    <div class="sun" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><radialGradient id="sg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle cx="50" cy="50" r="64" fill="url(#sg)"/><circle cx="50" cy="50" r="21" fill="#F4F5F3"/><path d="M13.95 58.32A37 37 0 1 1 41.67 86.05" fill="none" stroke="#F4F5F3" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+    <div class="hero-body">
+      <div class="pill glass rise" style="animation-delay:.1s"><svg viewBox="2 0 40 40" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="60" height="20" fill="#E03C31"/><rect y="20" width="60" height="20" fill="#001489"/><path d="M0 0L24 20H60M0 40L24 20" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="bevel"/><path d="M0 0L24 20H60M0 40L24 20" fill="none" stroke="#007749" stroke-width="8.5" stroke-linejoin="bevel"/><path d="M0 0V40L19 20Z" fill="#FFB81C"/><path d="M0 5.5V34.5L14 20Z" fill="#000"/></svg>By South Africans, for South Africans</div>
+      <h1 class="rise" style="animation-delay:.2s">Ads that bring customers in. <span>A WhatsApp assistant that books them.</span></h1>
+      <p class="lede rise" style="animation-delay:.35s">Sol Media runs your Meta ads and builds the WhatsApp replies and website behind them, so every enquiry gets an answer, even at 9pm.</p>
+      <div class="actions rise" style="animation-delay:.5s">
+        <a class="btn paper" href="#contact">Book a free call</a>
+        <a class="btn glassb" href="#services">See what we do</a>
+      </div>
+    </div>
+    <div class="strip glass rise" style="animation-delay:.7s">
+      <ol>
+        <li><b>The ad</b><span>Someone sees you on Facebook or Instagram.</span></li>
+        <li><b>WhatsApp</b><span>They tap it and a chat with your business opens.</span></li>
+        <li><b>The assistant</b><span>It answers, collects details and books them in.</span></li>
+        <li><b>Your team</b><span>You take over with a booking, or a person who asked for you.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="statement">
+    <div class="wrap">
+      <p>An ad is only as good as the reply it gets. <span>We run the ads that start the conversation and build the assistant that finishes it.</span></p>
+    </div>
+  </section>
+
+  <section id="services" style="padding-top:40px">
+    <div class="wrap">
+      <div class="head">
+        <h2>Three things, built to work together.</h2>
+        <p>Ads bring people in, the assistant answers and books them, and the website gives them somewhere to land.</p>
+      </div>
+      <div class="svc">
+        <div class="tabs" role="tablist" aria-label="Services">
+          <div class="item" role="presentation">
+          <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="false" tabindex="-1"><span class="t">Meta ads</span></button>
+            <div class="more"><div>
+              <span class="flag">Our specialty</span>
+              <p>Facebook and Instagram campaigns built to start a WhatsApp conversation, not just collect clicks. Clear reporting, so you always know where your money went.</p>
+              <ul><li>Click-to-WhatsApp campaigns</li><li>Creative and copy direction</li><li>Audience testing and tracking</li><li>Weekly optimisation and a monthly report</li></ul>
+            </div></div>
+          </div>
+          <div class="item" role="presentation">
+          <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="t">WhatsApp assistant</span></button>
+            <div class="more"><div>
+              <p>An assistant on your business WhatsApp that handles the questions you answer every day, collects details and books appointments at any hour. It hands the chat to your team when someone asks for a person or it isn't sure.</p>
+              <ul><li>Prices, hours and location answered</li><li>Bookings and quote requests</li><li>Reminders and status messages</li><li>Handover to your team</li></ul>
+            </div></div>
+          </div>
+          <div class="item" role="presentation">
+          <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="t">Websites</span></button>
+            <div class="more"><div>
+              <p>Fast, mobile-first websites that look sharp and make it easy to get in touch. Built to be the place your ads send people.</p>
+              <ul><li>Design and build</li><li>Domain, hosting and email setup</li><li>Contact and booking forms</li><li>A WhatsApp button on every page</li></ul>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="stage sky">
+          <div class="clouds" aria-hidden="true" style="opacity:.8"><div class="cl b"></div><div class="cl a"></div></div>
+          <div class="pane ads" role="tabpanel" id="p0" aria-labelledby="t0">
+            <div class="gph"><div><b>Ad creative goes here</b><span>Real ad or campaign screenshot · 4:5</span></div></div>
+          </div>
+          <div class="pane on" role="tabpanel" id="p1" aria-labelledby="t1">
+            <div class="chatwrap">
+              <div class="chat" role="img" aria-label="Example WhatsApp conversation: a customer asks about a free trial and the assistant books them in for Saturday at 9:00.">
+                <div class="chat-h" aria-hidden="true"><i></i><div>Your business<small>Business account</small></div></div>
+                <div class="b in" aria-hidden="true">Hi, do you offer a free trial?</div>
+                <div class="b out" aria-hidden="true">Hi! Yes, you can book a free trial session. Which day suits you?</div>
+                <div class="b in" aria-hidden="true">Saturday morning</div>
+                <div class="b out" aria-hidden="true">Saturday at 9:00 is open. What's your name?</div>
+                <div class="b in" aria-hidden="true">Sam</div>
+                <div class="b out" aria-hidden="true">Booked, Sam. See you Saturday at 9:00.</div>
+              </div>
+              <span class="cap">Example conversation</span>
+            </div>
+          </div>
+          <div class="pane web" role="tabpanel" id="p2" aria-labelledby="t2">
+            <div class="browser">
+              <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="gph"><div><b>Website screenshot goes here</b><span>A site you have built · 16:10</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="also"><b>Also:</b> social media posting, ad and post creatives and content calendars, so your pages never look abandoned between campaigns.</p>
+    </div>
+  </section>
+
+  <section id="process" style="padding-top:60px">
+    <div class="wrap">
+      <div class="head"><h2>How we work</h2></div>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Discover</h3><p>A short call about your business, your customers and what a good month looks like.</p></div>
+        <div class="step"><b>2</b><h3>Build</h3><p>We set up your ads, tracking, WhatsApp assistant and landing page so everything connects.</p></div>
+        <div class="step"><b>3</b><h3>Launch</h3><p>Campaigns go live with an ad budget you have agreed in advance.</p></div>
+        <div class="step"><b>4</b><h3>Improve</h3><p>We review results every week and shift spend towards what works.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap g">
+      <div>
+        <h2>Built for small businesses.</h2>
+        <p class="sub">Made for businesses that run on bookings, like gyms, workshops, clinics and salons. No bloated retainers and no jargon.</p>
+      </div>
+      <div>
+        <div class="row"><h3>You own everything</h3><p>Your ad account, WhatsApp account, domain and hosting are set up in your name. If we part ways, you keep it all.</p></div>
+        <div class="row"><h3>We never hold your ad money</h3><p>You pay Meta directly from your own card. Our fee is separate and agreed upfront.</p></div>
+        <div class="row"><h3>Plain-English reporting</h3><p>A simple monthly summary of spend, enquiries and what we're changing next.</p></div>
+        <div class="row"><h3>The assistant knows its limits</h3><p>It sticks to the jobs you give it and hands over to a person when it isn't sure. Customer details are handled under POPIA.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sky contact" id="contact">
+    <div class="clouds" aria-hidden="true"><div class="cl b"></div><div class="cl a"></div></div>
+    <div class="wrap">
+      <h2>Let’s talk.</h2>
+      <div class="cgrid">
+        <div>
+          <p>Tell us about your business. We reply within one working day to set up a free call, or message us straight away on WhatsApp.</p>
+          <div class="actions"><a class="btn paper" href="https://wa.me/27745648235" rel="noopener">Chat on WhatsApp</a></div>
+          <ul class="reach">
+            <li><span>WhatsApp and calls</span><a href="tel:+27745648235">074 564 8235</a></li>
+            <li><span>Email</span><a href="mailto:solmedia.dh@gmail.com">solmedia.dh@gmail.com</a></li>
+          </ul>
+        </div>
+        <form id="f" class="glass">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Business name<input name="biz" autocomplete="organization"></label>
+          <label>What do you need?<select name="need"><option>Meta ads</option><option>A WhatsApp assistant</option><option>A website</option><option>A mix of these</option><option>Not sure yet</option></select></label>
+          <label>Anything we should know?<textarea name="msg"></textarea></label>
+          <button class="btn paper" type="submit">Send enquiry</button>
+        </form>
+      </div>
+      <div class="foot"><span>© 2026 Sol Media. By South Africans, for South Africans.</span><span>Meta ads · WhatsApp assistants · Websites</span></div>
+    </div>
+  </div>
+</main>
+
+<div class="tw">
+  <div class="twp" id="twp" hidden>
+    <div><h4>Theme</h4><div class="seg" id="th"><button data-v="light" aria-pressed="false">Light</button><button data-v="dark" aria-pressed="false">Dark</button></div></div>
+    <div><h4>Lapis shade</h4><div class="seg sw" id="sh">
+      <button data-v="#26619C" style="background:#26619C" aria-label="Classic lapis" aria-pressed="true"></button>
+      <button data-v="#1D4E8F" style="background:#1D4E8F" aria-label="Deep lapis" aria-pressed="false"></button>
+      <button data-v="#3B73B9" style="background:#3B73B9" aria-label="Bright lapis" aria-pressed="false"></button>
+    </div></div>
+  </div>
+  <button id="twb" aria-expanded="false" aria-controls="twp">Tweaks</button>
+</div>
+
+<script>
+var root=document.documentElement,twp=document.getElementById('twp'),twb=document.getElementById('twb');
+twb.addEventListener('click',function(){var o=twp.hidden;twp.hidden=!o;twb.setAttribute('aria-expanded',String(o))});
+function seg(id,fn){var el=document.getElementById(id);el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});fn(b.dataset.v)})}
+seg('th',function(v){root.setAttribute('data-theme',v)});
+seg('sh',function(v){root.style.setProperty('--lapis',v)});
+
+/* services stage */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab')),panes=[].slice.call(document.querySelectorAll('.pane')),
+      bs=[].slice.call(document.querySelectorAll('.chat .b')),timers=[],cur=1,seen=false,
+      still=window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window);
+  function stop(){timers.forEach(clearTimeout);timers=[]}
+  function play(){
+    stop();bs.forEach(function(b){b.classList.remove('on')});
+    if(still){bs.forEach(function(b){b.classList.add('on')});return}
+    bs.forEach(function(b,i){timers.push(setTimeout(function(){b.classList.add('on')},500+i*900))});
+  }
+  function pick(i,focus){
+    cur=i;
+    tabs.forEach(function(t,j){t.setAttribute('aria-selected',String(j===i));t.tabIndex=j===i?0:-1});
+    panes.forEach(function(p,j){p.classList.toggle('on',j===i)});
+    if(i===1&&seen)play();else if(i!==1)stop();
+    if(focus)tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){seen=true;pick(i)});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,n=null;
+      if(k==='ArrowDown'||k==='ArrowRight')n=(i+1)%tabs.length;
+      else if(k==='ArrowUp'||k==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;
+      else if(k==='Home')n=0;else if(k==='End')n=tabs.length-1;
+      if(n!==null){e.preventDefault();seen=true;pick(n,true)}
+    });
+  });
+  var stage=document.querySelector('.stage');
+  if(still){bs.forEach(function(b){b.classList.add('on')});seen=true;return}
+  new IntersectionObserver(function(es,io){
+    if(es[0].isIntersecting){seen=true;if(cur===1)play();io.disconnect()}
+  },{threshold:.5}).observe(stage);
+})();
+
+(function(){
+  var s=document.querySelector('.strip'),h=document.querySelector('.hero');
+  function set(){h.style.setProperty('--strip',(s.offsetHeight+parseFloat(getComputedStyle(s).marginBottom))+'px')}
+  set();window.addEventListener('resize',set);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(set);
+})();
+
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();var d=new FormData(e.target);
+  var body='Name: '+d.get('name')+'\nBusiness: '+d.get('biz')+'\nNeeds: '+d.get('need')+'\n\n'+d.get('msg');
+  location.href='mailto:solmedia.dh@gmail.com?subject='+encodeURIComponent('Enquiry from '+d.get('name'))+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
+
+</body></html>
